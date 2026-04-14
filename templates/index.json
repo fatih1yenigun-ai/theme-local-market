@@ -2,77 +2,259 @@
   "sections": {
     "slideshow-hero": {
       "type": "slideshow-hero",
-      "blocks": {
-        "slide-1": {
-          "type": "slide",
-          "settings": {
-            "heading": "Premium Erkek Bakım",
-            "prefix": "BASED BODYWORKS",
-            "button_1_label": "ÜRÜNLERE GÖZ AT",
-            "overlay_opacity": 40
-          }
-        }
-      },
-      "block_order": ["slide-1"]
+      "settings": {
+        "prefix": "YEREL PAZAR",
+        "heading": "Yöresel Lezzetler, Doğal Üretim",
+        "subheading": "Anadolu'nun en özel üreticilerinden, katkı maddesi içermeyen doğal ürünler sofranıza gelsin.",
+        "button_label": "Ürünleri Keşfedin",
+        "button_link": "/collections/all",
+        "image_overlay_opacity": 40
+      }
     },
     "social-proof": {
       "type": "social-proof",
+      "settings": {},
       "blocks": {
-        "feat-1": { "type": "feature", "settings": { "text": "%100 Doğal İçerik" } },
-        "feat-2": { "type": "feature", "settings": { "text": "Sülfat & Paraben İçermez" } },
-        "feat-3": { "type": "feature", "settings": { "text": "Dermatolog Onaylı" } }
+        "sp-1": {
+          "type": "badge",
+          "settings": {
+            "heading": "Doğrudan Üreticiden",
+            "text": "Aracısız, üreticiden sofranıza ulaşan taze ve doğal ürünler."
+          }
+        },
+        "sp-2": {
+          "type": "badge",
+          "settings": {
+            "heading": "Katkı Maddesi Yok",
+            "text": "Hiçbir ürünümüzde yapay katkı maddesi, koruyucu veya aroma bulunmaz."
+          }
+        },
+        "sp-3": {
+          "type": "badge",
+          "settings": {
+            "heading": "Günlük Taze",
+            "text": "Siparişler günlük olarak hazırlanır, tazeliğini koruyan özel ambalajla gönderilir."
+          }
+        }
       },
-      "block_order": ["feat-1", "feat-2", "feat-3"]
+      "block_order": [
+        "sp-1",
+        "sp-2",
+        "sp-3"
+      ]
+    },
+    "lm-producer-cards": {
+      "type": "lm-producer-cards",
+      "settings": {
+        "heading": "Üreticilerimiz"
+      },
+      "blocks": {
+        "pc-1": {
+          "type": "producer",
+          "settings": {
+            "name": "Mehmet Usta",
+            "specialty": "Zeytinyağı ustası",
+            "location": "Ayvalık",
+            "text": "Üç kuşaktır soğuk sıkım zeytinyağı üreten Mehmet Usta, Ayvalık'ın en köklü zeytinyağı ailelerinden. Her damla, yüzlerce yıllık geleneğin izlerini taşır."
+          }
+        },
+        "pc-2": {
+          "type": "producer",
+          "settings": {
+            "name": "Fatma Hanım",
+            "specialty": "Peynir üreticisi",
+            "location": "Kars",
+            "text": "Kars yaylalarında otlayan hayvanların sütünden geleneksel yöntemlerle üretilen peynirler. Fatma Hanım'ın gravyeri, bölgenin en ödüllü peynirlerinden."
+          }
+        },
+        "pc-3": {
+          "type": "producer",
+          "settings": {
+            "name": "Ali Bey",
+            "specialty": "Bal üreticisi",
+            "location": "Macahel",
+            "text": "Artvin Macahel vadisinin el değmemiş doğasında, endemik bitki çeşitliliğiyle ünlü yaylalarda üretilen saf bal. Hiçbir işlem görmeden doğrudan kovandan sofranıza."
+          }
+        },
+        "pc-4": {
+          "type": "producer",
+          "settings": {
+            "name": "Ayşe Teyze",
+            "specialty": "Baharat atölyesi",
+            "location": "Gaziantep",
+            "text": "Gaziantep'in tarihi baharat çarşısında dört kuşaktır el yapımı baharat karışımları hazırlayan Ayşe Teyze. Her karışım, yöresel tariflerin sırlarını barındırır."
+          }
+        }
+      },
+      "block_order": [
+        "pc-1",
+        "pc-2",
+        "pc-3",
+        "pc-4"
+      ]
     },
     "featured-collection": {
       "type": "featured-collection",
       "settings": {
-        "heading": "En Çok Satanlar",
-        "products_to_show": 4,
-        "columns_desktop": 4
+        "heading": "En Çok Tercih Edilenler",
+        "collection": "all",
+        "products_to_show": 4
       }
     },
     "image-with-text": {
       "type": "image-with-text",
-      "settings": {}
+      "settings": {
+        "heading": "Üreticiden Sofranıza",
+        "text": "<p>Anadolu'nun bereketli topraklarından gelen her ürün, geleneksel yöntemlerle ve sevgiyle üretilir. Biz bu ürünleri, tazeliğini koruyarak doğrudan sofranıza ulaştırıyoruz. Aracı yok, katkı maddesi yok; sadece doğal lezzet.</p>",
+        "button_label": "Hikayemizi Okuyun",
+        "button_link": "/pages/hakkimizda"
+      }
     },
     "why-choose": {
       "type": "why-choose",
-      "blocks": {
-        "r-1": { "type": "reason", "settings": { "title": "Doğal Formül", "description": "Zararlı kimyasallar içermeyen, doğal içeriklerle zenginleştirilmiş." } },
-        "r-2": { "type": "reason", "settings": { "title": "Bilimsel Yaklaşım", "description": "Dermatologlar tarafından test edilmiş ve onaylanmıştır." } },
-        "r-3": { "type": "reason", "settings": { "title": "Sürdürülebilir", "description": "Çevre dostu ambalaj ve sürdürülebilir üretim." } },
-        "r-4": { "type": "reason", "settings": { "title": "Hızlı Kargo", "description": "Siparişleriniz 1-3 iş günü içinde kapınızda." } }
+      "settings": {
+        "heading": "Neden Yerel Pazar?"
       },
-      "block_order": ["r-1", "r-2", "r-3", "r-4"]
+      "blocks": {
+        "wc-1": {
+          "type": "reason",
+          "settings": {
+            "heading": "Üreticiden Sofraya",
+            "text": "Aracı olmadan, doğrudan üreticiden sofranıza ulaşan taze ürünler."
+          }
+        },
+        "wc-2": {
+          "type": "reason",
+          "settings": {
+            "heading": "Doğal & Organik",
+            "text": "Yapay katkı maddesi içermeyen, doğal üretim yöntemleriyle hazırlanan ürünler."
+          }
+        },
+        "wc-3": {
+          "type": "reason",
+          "settings": {
+            "heading": "Hızlı Teslimat",
+            "text": "Siparişiniz özenle paketlenir ve en kısa sürede kapınıza ulaştırılır."
+          }
+        },
+        "wc-4": {
+          "type": "reason",
+          "settings": {
+            "heading": "Memnuniyet Garantisi",
+            "text": "Ürünlerimizden memnun kalmazsanız koşulsuz iade garantisi sunuyoruz."
+          }
+        }
+      },
+      "block_order": [
+        "wc-1",
+        "wc-2",
+        "wc-3",
+        "wc-4"
+      ]
     },
     "testimonials": {
       "type": "testimonials",
       "settings": {
-        "heading": "Müşterilerimiz Ne Diyor?"
+        "heading": "Müşterilerimizin Yorumları"
       },
       "blocks": {
-        "t-1": { "type": "testimonial", "settings": { "rating": 5, "text": "<p>Saçlarıma inanılmaz doku ve hacim veriyor. Kesinlikle tavsiye ederim.</p>", "author": "Ahmet K." } },
-        "t-2": { "type": "testimonial", "settings": { "rating": 5, "text": "<p>Doğal içerikleri sayesinde saçım çok daha sağlıklı görünüyor.</p>", "author": "Mehmet Y." } },
-        "t-3": { "type": "testimonial", "settings": { "rating": 4, "text": "<p>Kokusu harika ve gün boyu kalıcı. Çok memnunum.</p>", "author": "Burak S." } }
+        "t-1": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "text": "<p>Ayvalık zeytinyağının bu kadar farklı olabileceğini bilmiyordum. Market raflarındakilerle kıyaslanamayacak kadar lezzetli. Artık başka zeytinyağı almıyorum.</p>",
+            "author": "Burcu T.",
+            "title": "Doğrulanmış Alıcı",
+            "date": "2025-12-20"
+          }
+        },
+        "t-2": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 5,
+            "text": "<p>Macahel balını deneyince gerçek bal ile sahte bal arasındaki farkı anladım. Çocuklarıma gönül rahatlığıyla yedirebileceğim bir ürün. Harika bir platform.</p>",
+            "author": "Kemal A.",
+            "title": "Doğrulanmış Alıcı",
+            "date": "2025-11-15"
+          }
+        },
+        "t-3": {
+          "type": "testimonial",
+          "settings": {
+            "rating": 4,
+            "text": "<p>Gaziantep baharat karışımlarıyla yaptığım yemekler bambaşka bir lezzet kazandı. Paketleme çok özenli, tazeliğini koruyor. Düzenli sipariş veriyorum artık.</p>",
+            "author": "Deniz S.",
+            "title": "Doğrulanmış Alıcı",
+            "date": "2025-10-30"
+          }
+        }
       },
-      "block_order": ["t-1", "t-2", "t-3"]
+      "block_order": [
+        "t-1",
+        "t-2",
+        "t-3"
+      ]
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {
+        "heading": "Sıkça Sorulan Sorular"
+      },
+      "blocks": {
+        "faq-1": {
+          "type": "question",
+          "settings": {
+            "question": "Ürünlerin tazeliği nasıl sağlanıyor?",
+            "answer": "<p>Tüm siparişler günlük olarak hazırlanır ve tazeliğini korumak için özel soğuk zincir ambalajıyla gönderilir. Bozulabilir ürünler ekspres kargo ile teslim edilir.</p>"
+          }
+        },
+        "faq-2": {
+          "type": "question",
+          "settings": {
+            "question": "Teslimat süresi ne kadar?",
+            "answer": "<p>Siparişiniz 1-2 iş günü içinde hazırlanır ve kargoya verilir. İstanbul içi teslimatlar genellikle 1-2 gün, şehir dışı teslimatlar 2-4 iş günü sürer.</p>"
+          }
+        },
+        "faq-3": {
+          "type": "question",
+          "settings": {
+            "question": "İade ve değişim politikanız nedir?",
+            "answer": "<p>Ürünlerimizden memnun kalmazsanız teslim tarihinden itibaren 14 gün içinde koşulsuz iade yapabilirsiniz. Bozuk veya hasarlı ürünlerde ücretsiz değişim sağlanır.</p>"
+          }
+        },
+        "faq-4": {
+          "type": "question",
+          "settings": {
+            "question": "Ürünler gerçekten üreticiden mi geliyor?",
+            "answer": "<p>Evet, tüm ürünlerimiz doğrudan sözleşmeli üreticilerimizden temin edilir. Her üreticimizi yerinde ziyaret ediyor, üretim süreçlerini denetliyor ve kalite standartlarımıza uygunluğunu doğruluyoruz.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq-1",
+        "faq-2",
+        "faq-3",
+        "faq-4"
+      ]
     },
     "newsletter": {
       "type": "newsletter",
       "settings": {
-        "heading": "Bültene Abone Olun",
-        "description": "<p>İndirimler ve yeni ürünlerden ilk siz haberdar olun.</p>"
+        "heading": "Taze Haberler",
+        "subheading": "Yeni üreticiler, mevsimsel ürünler ve özel kampanyalardan haberdar olun.",
+        "button_label": "Abone Ol"
       }
     }
   },
   "order": [
     "slideshow-hero",
     "social-proof",
+    "lm-producer-cards",
     "featured-collection",
     "image-with-text",
     "why-choose",
     "testimonials",
+    "faq",
     "newsletter"
   ]
 }
